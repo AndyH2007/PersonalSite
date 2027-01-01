@@ -1,26 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    
-    <!-- Replace this line with your icon -->
-    <link rel="icon" href="%PUBLIC_URL%/images/fingerprint.webp" />
-    
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Andy Hou - Computer Science Student, Developer, Problem Solver"
-    />
-    
-    <!-- Replace this line with your icon for mobile -->
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/images/fingerprint.webp" />
-    
-    <link rel="manifest" href="%PUBLIC_URL%/images/fingerprint.webp" />
-    <title>Andy Hou | Developer & CS Student</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andy Hou — Computer Science at UW</title>
+  <meta name="description" content="Andy Hou studies computer science at the University of Washington. Explore his work at Token Metrics and the Neural Systems Lab, plus his competitive programming project LearnOlympiad.">
+  <link rel="icon" href="./ah.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./skyline.js"></script>
+  <script defer src="./contacts.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.38-3.91-1.38-.53-1.35-1.29-1.71-1.29-1.71-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.78 2.72 1.26 3.38.96.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.19-3.12-.12-.29-.51-1.47.12-3.07 0 0 .98-.31 3.2 1.19a11.02 11.02 0 0 1 5.82 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.22c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.5 8h3.2v10.5H4.5zm1.6-5a1.86 1.86 0 1 0 0 3.72A1.86 1.86 0 0 0 6.1 4Zm4 5h3.1v1.44h.05C13.69 9.62 14.75 8.74 16.34 8.74c3.3 0 3.91 2.17 3.91 5v5.76H17v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7v5.19H10.1z"/>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="12" cy="12" r="10"/>
+        <ellipse cx="12" cy="12" rx="4.25" ry="10"/>
+        <path d="M2 12h20"/>
+      </g>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></g>
+    </symbol>
+  </svg>
+  <main>
+    <section class="hero" aria-labelledby="intro">
+      <div class="bio">
+        <h1 id="intro">Andy Hou<span class="cursor" aria-hidden="true"></span></h1>
+        <p>I study computer science at the <a href="https://www.cs.washington.edu/">University of Washington</a>. I like solving problems in machine learning and low-level optimization, from proving an algorithm is correct to making it run faster.</p>
+        <div class="contacts">
+          <a href="https://github.com/AndyH2007" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/andyhou2007/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          <button type="button" class="copy-email" aria-label="Copy email address" title="Copy email address"><svg aria-hidden="true"><use href="#mail"/></svg>Email</button>
+        </div>
+      </div>
+      <figure>
+        <div class="sky">
+          <canvas width="240" height="132" role="img" aria-label="Pixel art of Seattle, with the Space Needle, Mount Rainier and a ferry on the water."></canvas>
+          <button class="orb" aria-label="Preview the skyline at another time"></button>
+        </div>
+        <figcaption>Seattle, WA <span>·</span> <time></time><span class="preview" hidden></span></figcaption>
+      </figure>
+    </section>
+    <section id="projects">
+      <h2>Experience &amp; projects</h2>
+      <details>
+        <summary>
+          <img src="./chart.svg" alt="">
+          <span><b>Token Metrics</b><span class="description">Crypto market data and analytics.</span></span>
+          <span class="stack">Intern</span>
+        </summary>
+        <div class="more">
+          <p>Token Metrics builds tools for following crypto markets and comparing trading strategies.</p>
+          <a href="https://tokenmetrics.com/"><svg aria-hidden="true"><use href="#globe"/></svg>Website</a>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <img src="./brain.svg" alt="">
+          <span><b>Neural Systems Lab</b><span class="description">Computational neuroscience at the University of Washington.</span></span>
+          <span class="stack">Research</span>
+        </summary>
+        <div class="more">
+          <p>The lab uses computer models to study how the brain processes information. Its research spans predictive coding, reinforcement learning and brain–computer interfaces.</p>
+          <a href="https://neural.cs.washington.edu/"><svg aria-hidden="true"><use href="#globe"/></svg>Website</a>
+        </div>
+      </details>
+      <details>
+        <summary>
+          <img src="./books.svg" alt="">
+          <span><b>LearnOlympiad</b><span class="description">An interactive study map for competitive programming.</span></span>
+          <span class="stack">Project</span>
+        </summary>
+        <div class="more">
+          <p>I used React to map algorithms and their prerequisites into a skill tree. For example, students can see how binary exponentiation leads to faster Fibonacci calculations. I used Firebase for sign-in and Firestore to track study streaks.</p>
+          <a href="https://github.com/AndyH2007/learnolympiad" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>Repository</a>
+        </div>
+      </details>
+    </section>
+    <section id="about">
+      <h2>About me</h2>
+      <p>Outside of work, I like to spend my free time bouldering and playing basketball. I’ve also competed in debate at the national level and volunteered as a teaching assistant at my local Chinese school.</p>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Andy Hou</span><button type="button" class="copy-email" title="Copy email address">ahnoduy77@gmail.com</button></footer>
+  <div id="copy-status" role="status" aria-atomic="true"></div>
+</body>
 </html>
